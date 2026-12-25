@@ -1,0 +1,7 @@
+# Direct dependencies; pip installs their required dependencies.
+mcp==1.26.0
+scikit-learn==1.7.2
+joblib==1.5.2
+
+# Keep FastMCP 1.x compatible with its settings dependency during the demo.
+pydantic-settings==2.12.0
